@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-labelledby="t d">
+  <title id="t">Lo que hace la app</title>
+  <desc id="d">Usuarios, creación, resolución con cuenta atrás y calificación</desc>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .card { fill: #ffffff; stroke: #d1d5db; }
+    .name { fill: #111827; font-size: 22px; font-weight: 700; }
+    .item { fill: #4b5563; font-size: 15px; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161b22; stroke: #30363d; }
+      .name { fill: #f0f6fc; }
+      .item { fill: #9ca3af; }
+    }
+  </style>
+  <g transform="translate(4 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#7c3aed"/>
+    <circle cx="44" cy="62" r="22" fill="#7c3aed"/>
+    <circle cx="44" cy="55" r="6.5" fill="#fff"/><path d="M31 75 C31 66 57 66 57 75 Z" fill="#fff"/>
+    <text class="name" x="76" y="70">Usuarios</text>
+    <g class="item">
+      <text x="24" y="120">Login y registro</text>
+      <text x="24" y="148">cambio de correo y rol</text>
+      <text x="24" y="176">resultados por usuario</text>
+    </g>
+  </g>
+  <g transform="translate(256 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#2563eb"/>
+    <circle cx="44" cy="62" r="22" fill="#2563eb"/>
+    <path d="M35 50 H49 L54 55 V75 H35 Z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M39 61 H50 M39 67 H50" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <text class="name" x="76" y="70">Exámenes</text>
+    <g class="item">
+      <text x="24" y="120">Crear, editar, eliminar</text>
+      <text x="24" y="148">buscador por título</text>
+      <text x="24" y="176">una respuesta correcta</text>
+    </g>
+  </g>
+  <g transform="translate(508 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#dc2626"/>
+    <circle cx="44" cy="62" r="22" fill="#dc2626"/>
+    <circle cx="44" cy="64" r="11" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M44 64 V57 M40 50 H48" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+    <text class="name" x="76" y="70">Reloj</text>
+    <g class="item">
+      <text x="24" y="120">Cuenta atrás</text>
+      <text x="24" y="148">rojo en el último minuto</text>
+      <text x="24" y="176">se envía al llegar a 0</text>
+    </g>
+  </g>
+  <g transform="translate(760 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#15803d"/>
+    <circle cx="44" cy="62" r="22" fill="#15803d"/>
+    <g fill="#fff"><rect x="33" y="62" width="6" height="12" rx="1.5"/><rect x="41" y="54" width="6" height="20" rx="1.5"/><rect x="49" y="58" width="6" height="16" rx="1.5"/></g>
+    <text class="name" x="76" y="70">Notas</text>
+    <g class="item">
+      <text x="24" y="120">Calificación automática</text>
+      <text x="24" y="148">aprobado o reprobado</text>
+      <text x="24" y="176">desglose por pregunta</text>
+    </g>
+  </g>
+</svg>
